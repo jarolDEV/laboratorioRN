@@ -1,10 +1,10 @@
 import React from "react";
-import { StatusBar } from "react-native";
+import { StatusBar } from "expo-status-bar";
 import { StyleSheet, Text, TextInput, TouchableOpacity, View, ImageBackground } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useNavigation } from "@react-navigation/native";
 
-export default function RegistrarCuenta() {
+export default function RegistrarUsuario() {
     const navigation = useNavigation();
 
     return (

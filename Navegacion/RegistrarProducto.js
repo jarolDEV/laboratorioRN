@@ -4,7 +4,7 @@ import { StyleSheet, Text, TextInput, TouchableOpacity, View, ImageBackground } 
 import { LinearGradient } from 'expo-linear-gradient';
 import { useNavigation } from "@react-navigation/native";
 
-export default function RecuperarContrasena() {
+export default function RegistrarProducto() {
     const navigation = useNavigation();
 
     return (
